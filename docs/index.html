@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080e1b">
+  <meta name="description" content="Explore the courses, learning tools, and projects of FutureReady Campus in an interactive orbital map.">
+  <title>Campus Universe · FutureReady Campus</title>
+  <link rel="icon" href="./campus.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./campus.css">
+  <script defer src="./catalog.js"></script>
+  <script defer src="./orbit.js"></script>
+  <script defer src="./campus.js"></script>
+</head>
+<body>
+  <a class="skip" href="#directory">Skip to directory</a>
+  <header><div class="shell top">
+    <a class="brand" href="./"><img alt="" width="42" height="42" src="./campus.svg">FutureReady <strong>Campus</strong></a>
+    <nav aria-label="Primary"><a href="#directory">Directory</a><a class="org" href="https://github.com/FutureReadyCampus">GitHub <span aria-hidden="true">↗</span></a></nav>
+  </div></header>
+  <main>
+    <section class="sky"><div class="shell hero">
+      <div class="intro"><h1>Campus<br><em>Universe</em></h1>
+        <p>Explore the courses, tools, and projects that make up FutureReady Campus.</p>
+        <a class="explore" href="#directory">Explore the directory <span aria-hidden="true">↓</span></a>
+      </div>
+      <figure><canvas id="orbit" aria-label="Interactive orbital map. Select a system or use the directory filters below."></canvas><figcaption><span class="cross">✧</span> Select a planet to explore its repositories</figcaption></figure>
+    </div></section>
+    <section id="directory" class="shell" aria-labelledby="directory-title">
+      <div class="directory-head"><div><p class="caption">REPOSITORY DIRECTORY</p><h2 id="directory-title">Explore the systems</h2></div>
+        <label class="search"><span aria-hidden="true">⌕</span><input type="search" id="query" placeholder="Find a repository" aria-label="Find a repository"></label>
+      </div>
+      <div id="filters" class="filters" role="group" aria-label="Filter by system"></div>
+      <p id="status" class="sr" role="status"></p><div id="results"></div>
+      <noscript>Browse the <a href="https://github.com/orgs/FutureReadyCampus/repositories">organization’s repositories on GitHub</a>.</noscript>
+    </section>
+  </main>
+  <footer><div class="shell foot"><span>FutureReady Campus</span><a href="https://futurereadycampus.com/">Campus website ↗</a></div></footer>
+</body>
+</html>
